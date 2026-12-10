@@ -1,0 +1,29 @@
+Komafold Sample Library — license and attribution
+
+The comics in this folder (the files pepper-and-carrot-*.cbz and pepper-and-carrot-*.jpg) are
+Pepper&Carrot by David Revoy, www.peppercarrot.com.
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+The official license statement (https://www.peppercarrot.com/en/license/index.html, read 2026-12-09):
+  "Pepper&Carrot webcomics, translations and artworks are licensed under a Creative Commons
+   Attribution 4.0 International license unless otherwise noted (eg. fan-arts)
+   Copyright © David Revoy 2026, www.peppercarrot.com"
+
+Episodes included (English, official low-resolution pages, unchanged; only packed into CBZ and
+numbered 000.jpg, 001.jpg … in reading order):
+  Episode 1: The Potion of Flight (2014-05-10) — art and scenario: David Revoy;
+    proofreading: Amireeti, Alex Gryson.
+    https://www.peppercarrot.com/en/webcomic/ep01_Potion-of-Flight.html
+  Episode 2: Rainbow Potions (2014-07-25) — art and scenario: David Revoy;
+    proofreading: Amireeti, Alex Gryson.
+    https://www.peppercarrot.com/en/webcomic/ep02_Rainbow-potions.html
+  Episode 3: The Secret Ingredients (2014-10-03) — art and scenario: David Revoy;
+    proofreading: Amireeti, Alex Gryson.
+    https://www.peppercarrot.com/en/webcomic/ep03_The-secret-ingredients.html
+
+Changes: none to the artwork. Each CBZ adds a CREDITS.txt with this attribution.
+No endorsement by David Revoy or Pepper&Carrot is implied.
+
+The catalog feeds (*.xml) and this page are by Komafold and may be reused freely.

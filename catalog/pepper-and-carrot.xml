@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/">
+  <id>https://yksun.github.io/Komafold/catalog/pepper-and-carrot.xml</id>
+  <title>Pepper&amp;Carrot</title>
+  <updated>2026-12-10T03:58:11Z</updated>
+  <author><name>Komafold</name><uri>https://yksun.github.io/Komafold/</uri></author>
+  <link rel="self" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://yksun.github.io/Komafold/catalog/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="related" href="https://yksun.github.io/Komafold/catalog/LICENSE.txt" type="text/plain" title="License and attribution"/>
+  <rights>Pepper&amp;Carrot by David Revoy, www.peppercarrot.com, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Unchanged pages, packed as CBZ for the Komafold Sample Library.</rights>
+  <entry>
+    <id>urn:komafold:sample:pepper-and-carrot:01</id>
+    <title>Episode 1: The Potion of Flight</title>
+    <author><name>David Revoy</name><uri>https://www.peppercarrot.com</uri></author>
+    <updated>2026-12-10T03:58:11Z</updated>
+    <dc:issued>2014-05-10</dc:issued>
+    <dc:language>en</dc:language>
+    <rights>CC BY 4.0</rights>
+    <summary type="text">5 pages. Pepper&amp;Carrot by David Revoy, www.peppercarrot.com, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Unchanged pages, packed as CBZ for the Komafold Sample Library.</summary>
+    <link rel="http://opds-spec.org/image" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-01.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-01.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition/open-access" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-01.cbz" type="application/vnd.comicbook+zip"/>
+  </entry>
+  <entry>
+    <id>urn:komafold:sample:pepper-and-carrot:02</id>
+    <title>Episode 2: Rainbow Potions</title>
+    <author><name>David Revoy</name><uri>https://www.peppercarrot.com</uri></author>
+    <updated>2026-12-10T03:58:11Z</updated>
+    <dc:issued>2014-07-25</dc:issued>
+    <dc:language>en</dc:language>
+    <rights>CC BY 4.0</rights>
+    <summary type="text">7 pages. Pepper&amp;Carrot by David Revoy, www.peppercarrot.com, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Unchanged pages, packed as CBZ for the Komafold Sample Library.</summary>
+    <link rel="http://opds-spec.org/image" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-02.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-02.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition/open-access" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-02.cbz" type="application/vnd.comicbook+zip"/>
+  </entry>
+  <entry>
+    <id>urn:komafold:sample:pepper-and-carrot:03</id>
+    <title>Episode 3: The Secret Ingredients</title>
+    <author><name>David Revoy</name><uri>https://www.peppercarrot.com</uri></author>
+    <updated>2026-12-10T03:58:11Z</updated>
+    <dc:issued>2014-10-03</dc:issued>
+    <dc:language>en</dc:language>
+    <rights>CC BY 4.0</rights>
+    <summary type="text">9 pages. Pepper&amp;Carrot by David Revoy, www.peppercarrot.com, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Unchanged pages, packed as CBZ for the Komafold Sample Library.</summary>
+    <link rel="http://opds-spec.org/image" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-03.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-03.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition/open-access" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-03.cbz" type="application/vnd.comicbook+zip"/>
+  </entry>
+</feed>

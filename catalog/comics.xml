@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/">
+  <id>https://yksun.github.io/Komafold/catalog/comics.xml</id>
+  <title>Comics</title>
+  <updated>2026-12-10T03:58:11Z</updated>
+  <author><name>Komafold</name><uri>https://yksun.github.io/Komafold/</uri></author>
+  <link rel="self" href="https://yksun.github.io/Komafold/catalog/comics.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="start" href="https://yksun.github.io/Komafold/catalog/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="related" href="https://yksun.github.io/Komafold/catalog/LICENSE.txt" type="text/plain" title="License and attribution"/>
+  <rights>Pepper&amp;Carrot by David Revoy, www.peppercarrot.com, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Unchanged pages, packed as CBZ for the Komafold Sample Library.</rights>
+  <entry>
+    <id>https://yksun.github.io/Komafold/catalog/pepper-and-carrot.xml</id>
+    <title>Pepper&amp;Carrot</title>
+    <author><name>David Revoy</name><uri>https://www.peppercarrot.com</uri></author>
+    <updated>2026-12-10T03:58:11Z</updated>
+    <dc:language>en</dc:language>
+    <summary type="text">A young witch and her cat in the world of Hereva. Pepper&amp;Carrot by David Revoy, www.peppercarrot.com, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Unchanged pages, packed as CBZ for the Komafold Sample Library.</summary>
+    <link rel="http://opds-spec.org/image" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-01.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot-01.jpg" type="image/jpeg"/>
+    <link rel="subsection" href="https://yksun.github.io/Komafold/catalog/pepper-and-carrot.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  </entry>
+</feed>
