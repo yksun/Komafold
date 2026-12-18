@@ -4,7 +4,7 @@ Support and privacy pages for Komafold, a reader for comics, books and audio on 
 
 - Support: https://yksun.github.io/Komafold/
 - Privacy policy: https://yksun.github.io/Komafold/privacy.html
-- Contact: sunyukun9@gmail.com
+- Contact: komafold@ysun.dev
 
 Komafold ships with no content and no sources. It does not host, provide or recommend any comics, books or audio.
 
